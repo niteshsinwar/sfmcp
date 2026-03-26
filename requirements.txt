@@ -3,7 +3,7 @@ mcp[cli]==1.12.4           # includes mcp.server.fastmcp; Python >=3.11
 pydantic==2.11.7
 pydantic-settings==2.10.1
 python-dotenv==1.1.1
-requests==2.32.4           # used by your OAuth flow
+requests==2.33.0           # used by your OAuth flow
 simple-salesforce==1.12.6
 psutil==7.0.0
 
